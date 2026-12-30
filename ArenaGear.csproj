@@ -4,8 +4,8 @@
 		<TargetFramework>net10.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<Version>1.0.0</Version>
-		<OutputPath>bin\$(Configuration)\JustNU-$(AssemblyName)-$(version)-spt416\SPT_Runtime\user\mods\JustNU-$(AssemblyName)\</OutputPath>
+		<Version>1.0.1</Version>
+		<OutputPath>bin\$(Configuration)\JustNU-$(AssemblyName)-$(version)-spt417\SPT_Runtime\user\mods\JustNU-$(AssemblyName)\</OutputPath>
 		<PreserveCompilationContext>false</PreserveCompilationContext>
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 	</PropertyGroup>
